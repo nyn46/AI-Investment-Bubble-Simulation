@@ -1,1 +1,1 @@
-window.LIVE={"fetched":"2026-12-17","gdp":{"date":"2026-07-01","value":33056.203,"series":"GDP"},"hy":{"date":"2026-12-16","value":3.89,"series":"BAMLH0A0HYM2"},"vix":{"date":"2026-12-16","value":23.77,"series":"VIXCLS"},"ust10":{"date":"2026-12-16","value":4.9,"series":"DGS10"}};
+window.LIVE={"fetched":"2026-12-18","gdp":{"date":"2026-07-01","value":33056.203,"series":"GDP"},"hy":{"date":"2026-12-17","value":3.71,"series":"BAMLH0A0HYM2"},"vix":{"date":"2026-12-17","value":20.38,"series":"VIXCLS"}};
